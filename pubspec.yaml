@@ -1,0 +1,28 @@
+name: detect_cameras_behavior
+description: App Flutter para detectar cámaras y analizar malos comportamientos (plantilla).
+publish_to: "none"
+version: 0.1.0
+
+environment:
+  sdk: ">=2.17.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  provider: ^6.0.0
+  camera: ^0.10.0
+  permission_handler: ^10.0.0
+  http: ^0.13.0
+  tflite_flutter: ^0.10.0
+  tflite_flutter_helper: ^0.3.0
+  multicast_dns: ^0.3.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/models/model.tflite
+    - assets/models/labels.txt
